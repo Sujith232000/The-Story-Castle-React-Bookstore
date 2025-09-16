@@ -1,0 +1,62 @@
+.confirmation-page {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+    background-color: #FEFAE0;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.confirmation-page h2 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.no-order-message {
+    text-align: center;
+}
+
+.no-order-message p {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+.confirmation-details {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+.order-info,
+.order-summary,
+.customer-info {
+    background-color: #ecc7a0;
+    padding: 1.5rem;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.order-info h3,
+.order-summary h3,
+.customer-info h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.order-info p,
+.customer-info p {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+    margin-left: 48px;
+}
+
+.thank-you-message {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.thank-you-message p {
+    font-size: 1.2rem;
+    font-weight: bold;
+}

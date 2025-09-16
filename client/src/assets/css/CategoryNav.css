@@ -1,0 +1,23 @@
+.category-menu {
+    background-color: #f8f2de;
+    padding: 10px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.category-menu ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.category-menu a {
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+}
+
+.selected-category a {
+    color: blue;
+    text-decoration: underline;
+}

@@ -1,0 +1,34 @@
+# For a quick start check out our HTTP Requests collection (Tools|HTTP Client|Open HTTP Requests Collection) or
+# paste cURL into the file and request will be converted to HTTP Request format.
+#
+# Following HTTP Request Live Templates are available:
+# * 'gtrp' and 'gtr' create a GET request with or without query parameters;
+# * 'ptr' and 'ptrp' create a POST request with a simple or parameter-like body;
+# * 'mptr' and 'fptr' create a POST request to submit a form with a text or file field (multipart/form-data);
+
+GET http://localhost:8080/ReddyBookstoreReactOrder/api/categories/name/Fiction/books/
+Accept: application/json
+
+###
+fetch("http://webdev.cs.vt.edu/ReddyBookstoreReactOrder/api/orders", {
+  "headers": {
+    "accept": "application/json, text/plain, */*",
+    "content-type": "application/json",
+    "Referer": "http://localhost:3000/",
+    "Referrer-Policy": "strict-origin-when-cross-origin"
+  },
+  "body": "{\"customerForm\":{\"name\":\"Sujith Reddy\",\"address\":\"2251 Pimmit Drive\",\"phone\":\"5712829443\",\"email\":\"sujithreddy@vt.edu\",\"ccNumber\":\"4867-9600-7281-8122\",\"ccExpiryMonth\":11,\"ccExpiryYear\":2024},\"cart\":{\"itemArray\":[{\"id\":1021,\"book\":{\"bookId\":1021,\"isPublic\":false,\"price\":10,\"title\":\"Snow Crash\",\"author\":\"Neal Stephenson\"},\"quantity\":1}]}}",
+  "method": "POST"
+});
+fetch("http://webdev.cs.vt.edu/ReddyBookstoreReactOrder/api/orders", {
+  "headers": {
+    "accept": "application/json, text/plain, */*",
+    "content-type": "application/json"
+  },
+  "referrer": "http://localhost:3000/",
+  "referrerPolicy": "strict-origin-when-cross-origin",
+  "body": "{\"customerForm\":{\"name\":\"Sujith Reddy\",\"address\":\"2251 Pimmit Drive\",\"phone\":\"5712829443\",\"email\":\"sujithreddy@vt.edu\",\"ccNumber\":\"4867-9600-7281-8122\",\"ccExpiryMonth\":11,\"ccExpiryYear\":2024},\"cart\":{\"itemArray\":[{\"id\":1021,\"book\":{\"bookId\":1021,\"isPublic\":false,\"price\":10,\"title\":\"Snow Crash\",\"author\":\"Neal Stephenson\"},\"quantity\":1}]}}",
+  "method": "POST",
+  "mode": "cors",
+  "credentials": "omit"
+});

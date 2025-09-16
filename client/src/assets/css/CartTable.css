@@ -1,0 +1,278 @@
+.cart-table {
+    display: grid;
+    grid-template-columns: max-content minmax(10em, 20em) repeat(3, max-content);
+    row-gap: 1em;
+    width: fit-content;
+    margin: 0 auto;
+    padding-bottom: 30px;
+    background-color: #ecc7a0;
+}
+
+.cart2 {
+    display: contents;
+}
+
+.list {
+    display: contents;
+}
+
+.table-heading {
+    background-color: black;
+    color: white;
+}
+
+.table-heading > * {
+    background-color: black;
+    padding: 0.5em;
+}
+
+.heading-book {
+}
+
+.heading-price {
+    width: 5em;
+    grid-column: 3 / 4;
+    text-align: center;
+}
+
+.heading-subtotal {
+    display: flex;
+    justify-content: center;
+    text-align: right;
+    grid-column: -2 / -1;
+}
+
+.cart-book-image {
+    padding: 0 1em;
+}
+
+.cart-book-image > * {
+    margin-left: auto;
+    margin-right: 0;
+}
+
+.cart2 img {
+    display: block;
+    width: 100px;
+    height: auto;
+    top: 0;
+
+}
+
+
+.narrow-rect {
+    width: 75px;
+    height: 100px;
+}
+
+.square {
+    width: 100px;
+    height: 100px;
+}
+
+.wide-rect {
+    width: 125px;
+    height: 100px;
+}
+
+.cart-book-price {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    grid-column: 3 / 4;
+}
+
+.cart-book-quantity {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 1em;
+    padding-right: 1em;
+}
+
+.cart-book-subtotal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: right;
+    padding-left: 1em;
+    padding-right: 1em;
+}
+
+.line-sep {
+    display: block;
+    height: 2px;
+    background-color: black;
+    grid-column: 1 / -1;
+}
+
+
+.icon-button {
+    border: none;
+    cursor: pointer;
+}
+
+.inc-button {
+    font-size: 1.125rem;
+    color: #4c4c4c;
+    margin-right: 0.25em;
+    background-color: #ecc7a0;
+}
+
+.inc-button:hover {
+    color: #000000
+}
+
+.dec-button {
+    font-size: 1.125rem;
+    color: #e5e5e5;
+    background-color: #ecc7a0;
+}
+
+.dec-button:hover {
+    color: #aaa;
+}
+
+
+.dec-arrow-button,
+.inc-arrow-button {
+    font-size: 1rem;
+    color: var(--primary-color);
+}
+
+
+input[type="number"] {
+    width: 4em;
+}
+
+select {
+    background-color: white;
+    border: 2px solid ;
+    border-radius: 3px;
+}
+.row-line {
+    border-bottom: 1px solid black;
+}
+.cart-book-title{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+.proceed-to-checkout-button {
+    background-color: black;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    color: #ffffff;
+}
+
+.proceed-to-checkout-button:hover {
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+}
+
+.continue-shopping-button {
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    background-color: #553c1f;
+    border-radius: 5px;
+    padding: 10px 20px;
+    color: #ffffff;
+}
+
+.continue-shopping-button:hover {
+    background-color: black;
+    border: 1px white;
+}
+
+.shopping-buttons{
+    display: flex;
+    margin: 10px;
+    justify-content: space-around;
+}
+
+.clear-cart-button {
+    background-color: #c1986c;
+    color: black;
+    border-radius: 5px;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.clear-cart-button:hover {
+    background-color: #dfcfc8;
+}
+
+.cart-header > p{
+    display: flex;
+    justify-content: center;
+    margin: 30px;
+    font-weight: bold;
+    font-size: 20px;
+
+}
+
+.clear-cart-part{
+    display: flex;
+    justify-content: center;
+    margin: 10px;
+}
+
+.sub-total{
+    font-weight: bold;
+    grid-column: 5 / -1;
+    padding-right: 15px;
+}
+
+.empty-cart{
+    height: 80vh;
+    text-align: center;
+    margin: 20px;
+
+}
+
+.empty-cart p{
+    font-size: 38px;
+    font-weight: bold;
+    padding: 20px;
+}
+
+
+.cart-page-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 85vh;
+}
+
+.cart-content {
+    flex: 1;
+    overflow-y: auto;
+    margin-bottom: 20px;
+}
+
+.footer {
+    background-color: #f1f1f1;
+    text-align: center;
+    padding: 10px 0;
+    position: sticky;
+    bottom: 0;
+}
+
+.cart-page-container{
+    overflow-y: scroll;
+}
+.heading-quantity{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.quantity{
+    margin-left: 7px;
+}

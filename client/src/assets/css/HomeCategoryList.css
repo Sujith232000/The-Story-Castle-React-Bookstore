@@ -1,0 +1,42 @@
+.best-sellers {
+    text-align: center;
+    padding: 50px;
+    background-color: #DDA15E;
+    height: 60vh;
+}
+
+.best-sellers h3 {
+    font-size: 20px;
+    margin-bottom: 30px;
+    text-decoration: underline;
+}
+
+.book-grid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4.5rem;
+}
+
+.book-item {
+    text-align: center;
+}
+
+.book-item img {
+    width: 187px;
+    height: 287px;
+    border: 2px solid black;
+}
+
+.book-item p {
+    margin-top: 10px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.book-item a {
+    text-decoration: none;
+    color: #000;
+}
+
+
